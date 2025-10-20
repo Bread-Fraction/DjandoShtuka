@@ -1,0 +1,44 @@
+:root{
+    --blue: rgb(13, 110, 253);
+    --gray: rgb(108, 117, 125);
+    --light: rgb(248, 249, 250);
+}
+
+body {
+    margin: 0 30px;
+    padding: 0;
+    font-family: system-ui, Roboto, Arial;
+    display: flex;
+}
+
+a {
+    color: var(--blue);
+    text-decoration: none;
+}
+
+h1 {
+    border-bottom: 1px solid var(--gray);
+    padding: 0 0 10px 0;
+}
+
+h2 {
+    margin: 30px 0 0;
+}
+
+main {
+    margin: 30px;
+    flex-grow: 1;
+}
+
+#sidebar {
+    flex: 0 0 30em;
+    padding: 10px 20px;
+    background: var(--light);
+
+}
+
+.date {
+    color: var(--gray);
+    font-size: 0.7em;
+    font-style: italic;
+}
